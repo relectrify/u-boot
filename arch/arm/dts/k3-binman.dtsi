@@ -274,7 +274,7 @@
 					entry = <CONFIG_K3_ATF_LOAD_ADDR>;
 					ti-secure {
 						content = <&atf>;
-						keyfile = "custMpk.pem";
+						keyfile = CONFIG_SYS_K3_KEY;
 					};
 					atf: atf-bl31 {
 					};
@@ -290,7 +290,7 @@
 					entry = <CONFIG_K3_OPTEE_LOAD_ADDR>;
 					ti-secure {
 						content = <&tee>;
-						keyfile = "custMpk.pem";
+						keyfile = CONFIG_SYS_K3_KEY;
 					};
 					tee: tee-os {
 					};
@@ -316,7 +316,7 @@
 					entry = <CONFIG_SPL_TEXT_BASE>;
 					ti-secure {
 						content = <&u_boot_spl_nodtb>;
-						keyfile = "custMpk.pem";
+						keyfile = CONFIG_SYS_K3_KEY;
 
 					};
 					u_boot_spl_nodtb: blob-ext {
@@ -404,7 +404,7 @@
 					load = <CONFIG_TEXT_BASE>;
 					ti-secure {
 						content = <&u_boot_nodtb>;
-						keyfile = "custMpk.pem";
+						keyfile = CONFIG_SYS_K3_KEY;
 					};
 					u_boot_nodtb: u-boot-nodtb {
 					};
