@@ -199,7 +199,6 @@ emailAddress           = {req_dist_name_dict['emailAddress']}
  1.3.6.1.4.1.294.1.2 = ASN1:SEQUENCE:image_integrity
  1.3.6.1.4.1.294.1.3 = ASN1:SEQUENCE:swrv
 # 1.3.6.1.4.1.294.1.4 = ASN1:SEQUENCE:encryption
- 1.3.6.1.4.1.294.1.8 = ASN1:SEQUENCE:debug
 
  [ boot_seq ]
  certType = INTEGER:{cert_type}
@@ -220,12 +219,6 @@ emailAddress           = {req_dist_name_dict['emailAddress']}
 # randomString = FORMAT:HEX,OCT:TEST_IMAGE_ENC_RS
 # iterationCnt = INTEGER:TEST_IMAGE_KEY_DERIVE_INDEX
 # salt = FORMAT:HEX,OCT:TEST_IMAGE_KEY_DERIVE_SALT
-
- [ debug ]
- debugUID = FORMAT:HEX,OCT:0000000000000000000000000000000000000000000000000000000000000000
- debugType = INTEGER:4
- coreDbgEn = INTEGER:0
- coreDbgSecEn = INTEGER:0
 ''', file=outf)
         args = ['req', '-new', '-x509', '-key', key_fname, '-nodes',
                 '-outform', 'DER', '-out', cert_fname, '-config', config_fname,
